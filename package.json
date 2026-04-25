@@ -1,0 +1,13 @@
+{
+  "name": "postman-advanced-api-project",
+  "version": "1.0.0",
+  "description": "Advanced API Automation with Postman and Newman",
+  "scripts": {
+    "test": "newman run \"collections/Adv.postman_collection.json\" -e \"environments/Restful Booker DEV.postman_environment.json\" -r htmlextra --reporter-htmlextra-export reports/report.html",
+    "test:data": "newman run \"collections/Adv.postman_collection.json\" -e \"environments/Restful Booker DEV.postman_environment.json\" -d data/bookings.csv --folder \"Data Driven\" -r htmlextra --reporter-htmlextra-export reports/data-driven-report.html",
+    "test:cli": "newman run \"collections/Adv.postman_collection.json\" -e \"environments/Restful Booker DEV.postman_environment.json\""
+  },
+  "keywords": ["postman", "newman", "api-testing", "automation"],
+  "author": "Yusuf Ahmed",
+  "license": "ISC"
+}

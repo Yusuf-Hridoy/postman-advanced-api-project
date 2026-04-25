@@ -1,0 +1,6 @@
+firstname,lastname,totalprice,depositpaid,checkin,checkout,additionalneeds
+Yusuf,Ahmed,500,true,2025-01-01,2025-01-07,Breakfast
+John,Doe,300,false,2025-02-01,2025-02-05,Lunch
+Sarah,Khan,750,true,2025-03-10,2025-03-15,Breakfast and Dinner
+Ali,Hassan,200,false,2025-04-01,2025-04-03,None
+Emma,Wilson,900,true,2025-05-20,2025-05-25,Airport Transfer
